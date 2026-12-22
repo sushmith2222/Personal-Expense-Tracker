@@ -88,4 +88,4 @@ The main objective of this project is to develop a simple and user-friendly fina
 
 ## Author
 
-BCA Student
+Sushmitha
