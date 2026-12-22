@@ -1,0 +1,279 @@
+
+/* GLOBAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    color: #1d2358;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:
+        linear-gradient(155deg, transparent 55%, rgba(255,190,230,.55) 70%, transparent 85%),
+        linear-gradient(135deg, #8ea8f5 0%, #9d8ce8 50%, #7b6fd0 100%) fixed;
+}
+
+/* DASHBOARD HEADER */
+.user-bar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #1d2358;
+    font-weight: 600;
+}
+
+.brand {
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+    margin: 16px 0 20px;
+    text-shadow: 0 3px 12px rgba(30,20,90,.35);
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px;
+    background: #20255f;
+    border-radius: 14px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 9px;
+}
+
+.menu a:hover,
+.menu a:focus,
+.menu a.active {
+    background: #4350a8;
+}
+
+/* DASHBOARD */
+.page-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.stat,
+.welcome-panel {
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 12px 28px rgba(35,25,100,.22);
+}
+
+.stat {
+    height: 100%;
+    overflow-wrap: anywhere;
+}
+
+.stat h5 {
+    font-size: 16px;
+}
+
+.stat h3 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.stat p {
+    margin: 0;
+    opacity: .75;
+}
+
+.income {
+    background: linear-gradient(#effbef, #9fe3aa);
+}
+
+.expense {
+    background: linear-gradient(#fff0ea, #ffb497);
+}
+
+.balance {
+    background: linear-gradient(#eaf4ff, #99d5fb);
+}
+
+.welcome-panel {
+    background: #f6f4ff;
+}
+
+/* COMMON PAGE HEADER */
+.app-header {
+    text-align: center;
+    padding: 25px 15px 10px;
+}
+
+.app-header h1 {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    text-shadow: 0 3px 12px rgba(30,20,90,.35);
+}
+
+.app-header a {
+    color: white;
+    text-decoration: none;
+}
+
+/* FORM AND TABLE PANELS */
+.app-panel {
+    background: #f8f7ff;
+    border: 1px solid rgba(255,255,255,.65);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 12px 30px rgba(35,25,100,.22);
+    margin-bottom: 25px;
+}
+
+.app-panel h2,
+.app-panel h3,
+.app-panel h4 {
+    color: #20255f;
+    font-weight: 700;
+}
+
+.app-panel h2 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.app-panel h4 {
+    margin-bottom: 20px;
+}
+
+/* FORM ELEMENTS */
+.form-label {
+    color: #292d63;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-control,
+.form-select {
+    min-height: 45px;
+    border: 1px solid #c8c9e8;
+    border-radius: 9px;
+    background-color: #fff;
+    color: #252858;
+    padding: 10px 13px;
+}
+
+textarea.form-control {
+    min-height: 95px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7774d9;
+    box-shadow: 0 0 0 3px rgba(119,116,217,.15);
+}
+
+/* BUTTONS */
+.btn {
+    border-radius: 9px;
+    font-weight: 600;
+    padding: 10px 17px;
+    transition: .2s ease;
+}
+
+.btn-primary {
+    background: #343b91;
+    border-color: #343b91;
+}
+
+.btn-primary:hover {
+    background: #252b70;
+    border-color: #252b70;
+}
+
+.btn-danger {
+    background: #d9536c;
+    border-color: #d9536c;
+}
+
+.btn-light {
+    color: #292d63;
+}
+
+.btn-outline-secondary {
+    border-color: #777ba7;
+    color: #343b70;
+}
+
+.btn-outline-secondary:hover {
+    background: #343b70;
+    color: white;
+}
+
+/* TABLES */
+.table-responsive {
+    border-radius: 10px;
+}
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #292e70;
+    color: white;
+    border-color: #454b91;
+    padding: 13px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 12px;
+    color: #292d63;
+    background: #fff;
+}
+
+.table tbody tr:hover td {
+    background: #efefff;
+}
+
+/* ALERTS */
+.alert {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* PAGE NAVIGATION */
+.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .menu {
+        gap: 3px;
+    }
+
+    .menu a {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .app-panel {
+        padding: 20px;
+    }
+
+    .app-header h1 {
+        font-size: 25px;
+    }
+
+    .stat h3 {
+        font-size: 25px;
+    }
+}
