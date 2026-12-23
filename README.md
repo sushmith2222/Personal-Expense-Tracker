@@ -31,12 +31,10 @@ A web-based Personal Expense Tracker developed using PHP and MySQL. This applica
 
 ```text
 expense_tracker/
-expense_tracker/
 │
 ├── assets/
 │   ├── css/
 │   │   └── style.css
-│   │
 │   └── js/
 │       └── script.js
 │
@@ -64,11 +62,10 @@ expense_tracker/
 │
 ├── budget.php
 ├── dashboard.php
+├── export.php
+├── index.php
 ├── README.md
 └── .gitignore
-|__export.php
-```
-
 ## Installation and Setup
 
 1. Install XAMPP on your computer.
